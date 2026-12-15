@@ -44,13 +44,13 @@ ACTools vérifie au démarrage si une nouvelle version est disponible (désactiv
 
 ## Vos données
 
-Tout reste sur votre ordinateur, dans `%APPDATA%\ACTools`, séparé du dossier du programme. Des sauvegardes automatiques sont faites, et **Fichier › Enregistrer sous** crée une archive complète (`.actbackup`), restaurable avec **Fichier › Importer**.
+Tout reste sur votre ordinateur, dans `%LOCALAPPDATA%\ACTools Data`, séparé du dossier du programme. Des sauvegardes automatiques sont faites, et **Fichier › Enregistrer sous** crée une archive complète (`.actbackup`), restaurable avec **Fichier › Importer**.
 
 ACTools ne contacte Internet que pour vérifier les mises à jour, auprès de GitHub. Aucun compte, aucune télémétrie.
 
 ## Désinstaller
 
-**Paramètres Windows › Applications › Applications installées › ACTools › Désinstaller.** Vos données ne sont pas supprimées : effacez le dossier `%APPDATA%\ACTools` si vous voulez tout retirer.
+**Paramètres Windows › Applications › Applications installées › ACTools › Désinstaller.** Vos données ne sont pas supprimées : effacez le dossier `%LOCALAPPDATA%\ACTools Data` si vous voulez tout retirer.
 
 ## Version portable
 
