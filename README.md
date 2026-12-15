@@ -20,6 +20,13 @@
   <img src="docs/assets/accueil.png" alt="Page d'accueil d'ACTools" width="860">
 </p>
 
+## Applications incluses
+
+- **RackFlow** : documentation des baies, équipements, ports, câblage et statut NAC. Disponible dans ACTools et en application séparée (`RackFlow.exe`, raccourci « RackFlow » dans le menu Démarrer). Un projet de la version web se récupère avec **Projet JSON** puis **Importer**.
+- **Bloc-notes** : notes rapides enregistrées automatiquement.
+
+Toutes les données restent dans `%LOCALAPPDATA%\ACTools Data`, sur votre ordinateur.
+
 ## Installer
 
 1. Téléchargez **[`ACTools-win-Setup.exe`](https://github.com/alexis-cgl/ACTools/releases/latest/download/ACTools-win-Setup.exe)**.
