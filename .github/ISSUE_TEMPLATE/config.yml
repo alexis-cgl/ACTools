@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Aide et questions fréquentes
+    url: https://alexis-cgl.github.io/ACTools/#aide
+    about: Installation, avertissement Windows, mises à jour, données.

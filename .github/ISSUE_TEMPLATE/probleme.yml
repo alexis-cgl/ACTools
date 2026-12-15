@@ -1,0 +1,24 @@
+name: Signaler un problème
+description: Quelque chose ne fonctionne pas comme prévu dans ACTools.
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version d'ACTools
+      description: Aide › À propos
+      placeholder: "0.2.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Version de Windows
+      placeholder: "Windows 11 24H2"
+  - type: textarea
+    id: description
+    attributes:
+      label: Que s'est-il passé ?
+      description: Ce que vous avez fait, ce que vous attendiez, ce qui s'est produit. N'indiquez pas de données personnelles.
+    validations:
+      required: true
