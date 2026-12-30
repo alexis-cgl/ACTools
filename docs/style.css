@@ -97,9 +97,11 @@ html.is-locked body { padding-right: var(--scrollbar, 0px); }
 .shot figcaption strong { color: var(--text); font-weight: 650; }
 
 /* Carrousel de l'aperçu (carousel.js). Sans JavaScript : la grille ci-dessus. */
+/* Témoin lu par carousel.js : sans cette feuille (ancienne version en cache), le carrousel ne s'active pas et la grille reste affichée. */
+[data-carousel] { --carousel-css: 2; }
 .carousel { --dur: 560ms; --ease: cubic-bezier(.22, .61, .36, 1); --gutter: 68px; display: block; position: relative; margin-top: 36px; }
 /* Toute la capture, sa légende et les indicateurs tiennent dans la hauteur de l'écran. */
-.carousel-stage { position: relative; padding-inline: var(--gutter); margin-inline: auto; max-width: max(520px, calc((100svh - 330px) * var(--ratio-num, 1.6) + 2 * var(--gutter))); }
+.carousel-stage { position: relative; padding-inline: var(--gutter); margin-inline: auto; max-width: min(calc(880px + 2 * var(--gutter)), max(520px, calc((100svh - 360px) * var(--ratio-num, 1.6) + 2 * var(--gutter)))); }
 .carousel-stage::before { content: ""; position: absolute; inset: 6% 14% 22%; background: radial-gradient(closest-side, var(--accent-soft), transparent); filter: blur(30px); opacity: .9; pointer-events: none; }
 .carousel-viewport { position: relative; display: grid; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
 .carousel-slide { grid-area: 1 / 1; opacity: 0; visibility: hidden; transform: translateX(var(--x, 0)); transition: opacity var(--dur) ease, transform var(--dur) var(--ease), visibility 0s linear var(--dur); }

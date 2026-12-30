@@ -453,7 +453,9 @@
     }
   }
 
-  const init = () => document.querySelectorAll('[data-carousel]').forEach(root => { if (!root.classList.contains('carousel')) new Carousel(root); });
+  // Styles absents ou périmés (cache du navigateur) : ne rien transformer, la grille d'origine reste lisible.
+  const styled = root => getComputedStyle(root).getPropertyValue('--carousel-css').trim() === '2';
+  const init = () => document.querySelectorAll('[data-carousel]').forEach(root => { if (!root.classList.contains('carousel') && styled(root)) new Carousel(root); });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
